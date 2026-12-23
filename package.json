@@ -26,7 +26,7 @@
     "@babel/plugin-proposal-class-properties": "^7.13.0",
     "@babel/preset-env": "^7.13.10",
     "@babel/preset-react": "^7.12.13",
-    "@storybook/addon-actions": "^4.1.18",
+    "@storybook/addon-actions": "^9.0.8",
     "@storybook/addon-links": "^4.1.18",
     "@storybook/addons": "^4.1.18",
     "@storybook/react": "^7.0.7",
